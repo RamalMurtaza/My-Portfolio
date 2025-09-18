@@ -14,7 +14,7 @@ function Services(){
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="src/3d (4).png"
+         src="3d (4).png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">
@@ -32,7 +32,7 @@ function Services(){
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="src\development.png"
+         src="development.png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">
@@ -49,7 +49,7 @@ If you are an entrepreneur, you know that your success cannot depend on the opin
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="src\feature.png"
+         src="feature.png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">
@@ -70,7 +70,7 @@ If you are an entrepreneur, you know that your success cannot depend on the opin
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="\image.png"
+         src="image.png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">
@@ -89,7 +89,7 @@ If you are an entrepreneur, you know that your success cannot depend on the opin
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="src/image.png"
+         src="image.png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">
@@ -107,7 +107,7 @@ If you are an entrepreneur, you know that your success cannot depend on the opin
        flex items-center justify-center transition-all duration-500 
       group-hover:bg-white  group-hover:translate-x-6">
         <img  className="w-10 h-10 transition duration-500 "
-         src="src/branding_watermark_60dp_000000_FILL0_wght100_GRAD0_opsz48.png"
+         src="branding_watermark_60dp_000000_FILL0_wght100_GRAD0_opsz48.png"
            alt="icon"/>
        </div>
     <div className="absolute top-14 left-5">

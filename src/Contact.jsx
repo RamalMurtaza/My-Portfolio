@@ -33,7 +33,7 @@ function Contact(){
   <div className="flex gap-3 items-center">
     <div className="w-14 h-14 bg-lime-700 rounded-full flex items-center justify-center overflow-hidden">
       <img
-        src="src/location_on_36dp_FFFFFF_FILL0_wght400_GRAD0_opsz40.png"
+        src="location_on_36dp_FFFFFF_FILL0_wght400_GRAD0_opsz40.png"
         className="w-7 h-7 "
         alt="Location Icon"
       />
@@ -47,7 +47,7 @@ function Contact(){
    <div className="flex gap-3 items-center">
     <div className="w-14 h-14 bg-lime-700 rounded-full flex items-center justify-center overflow-hidden">
       <img
-        src="src/phone_in_talk_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
+        src="phone_in_talk_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
         className="w-7 h-7 "
         alt="Location Icon"
       />
@@ -61,7 +61,7 @@ function Contact(){
       <div className="flex gap-3 items-center">
     <div className="w-14 h-14 bg-lime-700 rounded-full flex items-center justify-center overflow-hidden">
       <img
-        src="src/attach_email_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
+        src="attach_email_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
         className="w-7 h-7 "
         alt="Location Icon"
       />
@@ -76,7 +76,7 @@ function Contact(){
        <div className="flex gap-3 items-center">
     <div className="w-14 h-14 bg-lime-700 rounded-full flex items-center justify-center overflow-hidden">
       <img
-        src="src/globe_asia_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
+        src="globe_asia_37dp_FFFFFF_FILL0_wght500_GRAD0_opsz40.png"
         className="w-7 h-7 "
         alt="Location Icon"
       />

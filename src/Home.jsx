@@ -189,7 +189,7 @@ alt="Background"
           <div className="relative">
             <img
               className="w-[800px] h-[600px] absolute lg:right-24 md:right-0  -bottom-44 lg:block md:block sm:hidden hidden  "
-              src="public/istockphoto-497683995-612x612-removebg-preview.png"
+              src="istockphoto-497683995-612x612-removebg-preview.png"
             
               alt="Second Section" />
 
@@ -205,7 +205,7 @@ alt="Background"
         <div className="flex gap-3 pt-3 ml-8 ">
           <img
             className="w-16 h-16 border rounded-full bg-lime-700 p-2 lg:mt-14  md:mt-14 sm:mt-4 mt-4 lg:ml-36 md:ml-5"
-            src="src/redeem_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48 - Copy.png"
+            src="redeem_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48 - Copy.png"
             alt="Projects"
           />
           <div className="flex flex-col ">
@@ -222,7 +222,7 @@ alt="Background"
         <div className="flex lg:mt-3 md:mt-3 sm:mt-8 mt-8  ml-8">
           <img
             className="w-16 h-16 border rounded-full bg-lime-700 p-2 lg:mt-14  md:mt-14 sm:mt-4 mt-4"
-            src="src/partner_heart_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
+            src="partner_heart_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
             alt="Clients"
           />
           <div className="flex flex-col">
@@ -239,7 +239,7 @@ alt="Background"
         <div className="flex  lg:mt-3 md:mt-3 sm:mt-8 mt-8 ml-8">
           <img
             className="w-16 h-16 border rounded-full bg-lime-700 p-2 lg:mt-14  md:mt-14 sm:mt-4 mt-4"
-            src="src/coffee_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
+            src="coffee_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
             alt="Coffee"
           />
           <div className="flex flex-col">
@@ -255,7 +255,7 @@ alt="Background"
         <div className="flex  lg:mt-3 md:mt-3 sm:mt-8 mt-8 ml-8">
           <img
             className="w-16 h-16 border rounded-full bg-lime-700 p-2 lg:mt-14  md:mt-14 sm:mt-4 mt-4"
-            src="src/event_available_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
+            src="event_available_50dp_FFFFFF_FILL0_wght200_GRAD0_opsz48.png"
             alt="Experience"
           />
           <div className="flex flex-col">

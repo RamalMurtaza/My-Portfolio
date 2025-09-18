@@ -42,7 +42,7 @@ function Project(){
     <div>
       <img
         className="w-[400px] h-[350px]  border rounded-xl object-cover"
-        src="src/innovative-light-bulb-stockcake.jpg"
+        src="innovative-light-bulb-stockcake.jpg"
         alt="Project" />
     </div>
     <div>
