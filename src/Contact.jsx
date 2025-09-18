@@ -9,7 +9,7 @@ function Contact(){
    
     <div className=" w-full mt-24 h-[600px] flex lg:flex-row  gap-3 md:flex-row sm:flex-col flex-col">
     <div className="w-60"></div>
-   <div className="lg:w-[750px] md:w-[750px] sm:w-[550px] w-[300px]  m-auto h-[500px] flex flex-col   rounded-md lg:p-0 md:p-3 sm:p-3  bg-green-50">
+   <div className="lg:w-[750px] md:w-[750px] sm:w-[550px] w-[310px]  m-auto h-[510px] flex flex-col   rounded-md lg:p-0 md:p-3 sm:p-3  bg-green-50">
     <div className="flex lg:flex-row md:flex-row sm:flex-col flex-col gap-7 mx-auto  mt-16">
       <input className="lg:w-[290px] md:w-[290px] sm:w-[500px] w-[240px] border-2 border-lime-600 p-3  h-[50px]" type ="text" placeholder="Your Name" />
        <input className="lg:w-[290px] md:w-[290px] sm:w-[500px] w-[240px] border-2 border-lime-600 p-3  h-[50px]" type ="text" placeholder="Your Email" />
@@ -19,7 +19,7 @@ function Contact(){
         rows="5"
          placeholder="Message"
          className="lg:w-[610px] md:w-[610px] sm:w-[500px] w-[240px] border-2 border-lime-600 px-4 py-2 mt-6 mx-auto"></textarea>
-       <button className="w-44 h-14 mt-5 lg:ml-[68px] md:ml-0 sm:ml-2 ml-7 rounded-lg text-white bg-lime-800">Send Message</button>
+       <button className="w-44 h-14 mt-5 pb-2 lg:ml-[68px] md:ml-0 sm:ml-2 ml-8 rounded-lg text-white bg-lime-800">Send Message</button>
 
    </div>
 
@@ -117,7 +117,6 @@ function Contact(){
       </ul>
     </div>
 
-    {/* Row 3 - Contact */}
     <div>
       <h2 className="text-3xl font-semibold mb-3">Contact</h2>
       <p className="mb-1 text-2xl">📧 ramalurtaza@gmail.com</p>
@@ -125,7 +124,6 @@ function Contact(){
     </div>
   </div>
 
-  {/* Bottom bar */}
   <div className="mt-10 text-2xl pt-3 text-center  text-gray-400">
     © {new Date().getFullYear()} My Portfolio. All Rights Reserved.
   </div>

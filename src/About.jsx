@@ -3,7 +3,7 @@
 function About(){
     return(
         <div className="">
-        <div id="about" className="w-full h-[650px] flex ">
+        <div id="about" className="w-full lg:h-[650px] md:h-[650px] sm:h-[650px] h-[750px] flex ">
             <div className="  hidden lg:block w-64"></div>
 
            <div className="w-[450px] lg:block md:block sm:hidden hidden bg-brand-light">
